@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="pt-BR" class="h-full">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Declaração de Imposto de Renda 2026</title>
+
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script src="/_sdk/element_sdk.js"></script>
+    <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#0A0F1E',
+                            800: '#101729',
+                            700: '#161E35',
+                            600: '#1C2541'
+                        },
+                        emerald: {
+                            accent: '#00E676',
+                            glow: '#00E67640'
+                        }
+                    },
+                    fontFamily: {
+                        jakarta: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body class="h-full bg-navy-900 text-white overflow-auto">
+    <div class="w-full min-h-full grid-bg">
+
+        <nav class="fixed top-0 left-0 right-0 z-50 bg-navy-900/80 backdrop-blur-lg border-b border-white/5">
+            <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-gradient-to-br from-emerald-accent to-teal-400 flex items-center justify-center">
+                        <svg class="w-6 h-6 text-navy-900" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <span class="font-bold text-xl">IR<span class="text-emerald-accent">2026</span></span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#servicos" class="text-gray-400 hover:text-white transition">Serviços</a>
+                    <a href="#como-funciona" class="text-gray-400 hover:text-white transition">Como Funciona</a>
+                    <a href="#faq" class="text-gray-400 hover:text-white transition">FAQ</a>
+                    <a href="https://wa.me/5554997007749?text=Quero%20saber%20mais" target="_blank"
+                        rel="noopener noreferrer"
+                        class="bg-emerald-accent text-navy-900 px-5 py-2 rounded-full font-semibold hover:bg-emerald-400 transition">
+                        Começar Agora </a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="pt-32 pb-20 px-6">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="fade-in">
+                        <div
+                            class="inline-flex items-center gap-2 bg-emerald-accent/10 border border-emerald-accent/30 rounded-full px-4 py-2 mb-6">
+                            <span class="w-2 h-2 bg-emerald-accent rounded-full pulse-dot"></span>
+                            <span class="text-emerald-accent text-sm font-medium">Prazo 2026: Até 29 de Maio</span>
+                        </div>
+                        <h1 id="hero-title" class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+                            Declare seu IR com <span class="gradient-text">segurança</span> sem sair de casa</h1>
+                        <p id="hero-subtitle" class="text-xl text-gray-400 mb-8 leading-relaxed">Processo 100% digital,
+                            rápido e seguro. Deixe sua declaração com quem entende do assunto e fique longe da malha
+                            fina.</p>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <a id="cta-button" href="https://wa.me/5554997007749?text=Quero%20saber%20mais"
+                                target="_blank" rel="noopener noreferrer"
+                                class="glow-button bg-emerald-accent text-navy-900 px-8 py-4 rounded-full font-bold text-lg flex items-center justify-center gap-3">
+                                <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24">
+                                    <path
+                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                                </svg>
+                                <span id="cta-text">Falar no WhatsApp</span>
+                            </a>
+                            <a href="#como-funciona"
+                                class="border border-white/20 text-white px-8 py-4 rounded-full font-semibold text-lg flex items-center justify-center gap-2 hover:bg-white/5 transition">
+                                Como funciona
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="flex items-center gap-6 mt-10">
+                            <div class="flex -space-x-3">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-purple-500 border-2 border-navy-900">
+                                </div>
+                                <div
+                                    class="w-10 h-10 rounded-full bg-gradient-to-br from-pink-500 to-red-500 border-2 border-navy-900">
+                                </div>
+                                <div
+                                    class="w-10 h-10 rounded-full bg-gradient-to-br from-yellow-500 to-orange-500 border-2 border-navy-900">
+                                </div>
+                                <div
+                                    class="w-10 h-10 rounded-full bg-gradient-to-br from-green-500 to-teal-500 border-2 border-navy-900">
+                                </div>
+                            </div>
+                            <div>
+                                <p class="text-white font-semibold">+100 declarações</p>
+                                <p class="text-gray-500 text-sm">em 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative fade-in" style="animation-delay: 0.3s">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-emerald-accent/20 to-teal-500/20 rounded-3xl blur-3xl">
+                        </div>
+                        <div class="relative bg-navy-800 border border-white/10 rounded-3xl p-8">
+                            <div class="flex items-center gap-3 mb-6">
+                                <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                                <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                            </div>
+                            <div class="space-y-4">
+                                <div class="flex items-center gap-4 p-4 bg-navy-700/50 rounded-xl">
+                                    <div
+                                        class="w-12 h-12 rounded-xl bg-emerald-accent/20 flex items-center justify-center">
+                                        <svg class="w-6 h-6 text-emerald-accent" fill="none" stroke="currentColor"
+                                            viewbox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-white font-semibold">Documentos Recebidos</p>
+                                        <p class="text-gray-500 text-sm">Informe de rendimentos</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-4 p-4 bg-navy-700/50 rounded-xl">
+                                    <div class="w-12 h-12 rounded-xl bg-blue-500/20 flex items-center justify-center">
+                                        <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor"
+                                            viewbox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-white font-semibold">Em Análise</p>
+                                        <p class="text-gray-500 text-sm">Verificando dados...</p>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex items-center gap-4 p-4 bg-emerald-accent/10 border border-emerald-accent/30 rounded-xl">
+                                    <div
+                                        class="w-12 h-12 rounded-xl bg-emerald-accent/20 flex items-center justify-center">
+                                        <svg class="w-6 h-6 text-emerald-accent" fill="none" stroke="currentColor"
+                                            viewbox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M5 13l4 4L19 7" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-emerald-accent font-semibold">Declaração Enviada!</p>
+                                        <p class="text-gray-400 text-sm">Protocolo: 2025.0001234</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 px-6 bg-navy-800/50">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <span class="text-red-400 font-semibold text-sm uppercase tracking-wider">Atenção</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-4">Erros que levam à <span
+                            class="text-red-400">Malha Fina</span></h2>
+                    <p class="text-gray-400 max-w-2xl mx-auto">Milhares de brasileiros caem na malha fina todos os anos.
+                        Não seja mais um.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div
+                        class="bg-navy-700/50 border border-red-500/20 rounded-2xl p-6 hover:border-red-500/40 transition">
+                        <div class="w-12 h-12 rounded-xl bg-red-500/20 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-white font-semibold mb-2">Omissão de Rendimentos</h3>
+                        <p class="text-gray-500 text-sm">Não declarar todas as fontes de renda, incluindo freelances e
+                            investimentos.</p>
+                    </div>
+                    <div
+                        class="bg-navy-700/50 border border-red-500/20 rounded-2xl p-6 hover:border-red-500/40 transition">
+                        <div class="w-12 h-12 rounded-xl bg-red-500/20 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-white font-semibold mb-2">Erros de Cálculo</h3>
+                        <p class="text-gray-500 text-sm">Valores incorretos em deduções médicas e educacionais.</p>
+                    </div>
+                    <div
+                        class="bg-navy-700/50 border border-red-500/20 rounded-2xl p-6 hover:border-red-500/40 transition">
+                        <div class="w-12 h-12 rounded-xl bg-red-500/20 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-white font-semibold mb-2">Dependentes Errados</h3>
+                        <p class="text-gray-500 text-sm">Incluir dependentes que já declararam em outro CPF.</p>
+                    </div>
+                    <div
+                        class="bg-navy-700/50 border border-red-500/20 rounded-2xl p-6 hover:border-red-500/40 transition">
+                        <div class="w-12 h-12 rounded-xl bg-red-500/20 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-white font-semibold mb-2">Ganho de Capital</h3>
+                        <p class="text-gray-500 text-sm">Não declarar lucros com venda de ações, imóveis ou
+                            criptomoedas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="py-20 px-6">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <span class="text-emerald-accent font-semibold text-sm uppercase tracking-wider">Soluções</span>
+                    <h2 id="services-title" class="text-3xl md:text-4xl font-bold mt-4 mb-4">Nossos Serviços</h2>
+                    <p class="text-gray-400 max-w-2xl mx-auto">Escolha o serviço ideal para sua situação fiscal.</p>
+                </div>
+
+                <div class="flex flex-col md:flex-row justify-center gap-8">
+
+                    <div
+                        class="card-hover bg-navy-800 border border-white/10 rounded-3xl p-8 relative overflow-hidden max-w-md w-full">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-emerald-accent/10 rounded-full blur-3xl"></div>
+                        <div class="relative">
+                            <div
+                                class="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-accent to-teal-400 flex items-center justify-center mb-6">
+                                <svg class="w-8 h-8 text-navy-900" fill="none" stroke="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-3">Declaração Simplificada</h3>
+                            <p class="text-gray-400 mb-6">Para quem tem apenas salário CLT, aposentadoria ou pensão.
+                                Rápido e sem complicação.</p>
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-center gap-2 text-gray-300 text-sm">
+                                    <svg class="w-5 h-5 text-emerald-accent flex-shrink-0" fill="none"
+                                        stroke="currentColor" viewbox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M5 13l4 4L19 7" />
+                                    </svg> Análise completa dos informes
+                                </li>
+                                <li class="flex items-center gap-2 text-gray-300 text-sm">
+                                    <svg class="w-5 h-5 text-emerald-accent flex-shrink-0" fill="none"
+                                        stroke="currentColor" viewbox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M5 13l4 4L19 7" />
+                                    </svg> Deduções otimizadas
+                                </li>
+                                <li class="flex items-center gap-2 text-gray-300 text-sm">
+                                    <svg class="w-5 h-5 text-emerald-accent flex-shrink-0" fill="none"
+                                        stroke="currentColor" viewbox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M5 13l4 4L19 7" />
+                                    </svg> Protocolo em até 24h
+                                </li>
+                            </ul>
+                            <div class="border-t border-white/10 pt-6 mt-auto">
+                                <span class="text-gray-500 text-sm">A partir de</span>
+                                <p class="text-3xl font-bold text-white">R$ 150<span
+                                        class="text-lg text-gray-400 font-normal">,00</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="card-hover bg-gradient-to-b from-emerald-accent/20 to-navy-800 border border-emerald-accent/30 rounded-3xl p-8 pt-10 relative overflow-hidden max-w-md w-full">
+                        <div
+                            class="absolute top-0 left-1/2 -translate-x-1/2 bg-emerald-accent text-navy-900 px-6 py-1.5 rounded-b-xl text-sm font-bold shadow-lg">
+                            Mais Popular
+                        </div>
+
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-emerald-accent/20 rounded-full blur-3xl"></div>
+                        <div class="relative mt-2">
+                            <div
+                                class="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-accent to-teal-400 flex items-center justify-center mb-6">
+                                <svg class="w-8 h-8 text-navy-900" fill="none" stroke="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-3">Retificação</h3>
+                            <p class="text-gray-400 mb-6">Corrigimos erros de declarações anteriores e tiramos você da
+                                malha fina.</p>
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-center gap-2 text-gray-300 text-sm">
+                                    <svg class="w-5 h-5 text-emerald-accent flex-shrink-0" fill="none"
+                                        stroke="currentColor" viewbox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M5 13l4 4L19 7" />
+                                    </svg> Análise da pendência
+                                </li>
+                                <li class="flex items-center gap-2 text-gray-300 text-sm">
+                                    <svg class="w-5 h-5 text-emerald-accent flex-shrink-0" fill="none"
+                                        stroke="currentColor" viewbox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M5 13l4 4L19 7" />
+                                    </svg> Correção completa
+                                </li>
+                                <li class="flex items-center gap-2 text-gray-300 text-sm">
+                                    <svg class="w-5 h-5 text-emerald-accent flex-shrink-0" fill="none"
+                                        stroke="currentColor" viewbox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M5 13l4 4L19 7" />
+                                    </svg> Acompanhamento até liberação
+                                </li>
+                            </ul>
+                            <div class="border-t border-white/10 pt-6 mt-auto">
+                                <span class="text-gray-500 text-sm">A partir de</span>
+                                <p class="text-3xl font-bold text-white">R$ 200<span
+                                        class="text-lg text-gray-400 font-normal">,00</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section id="como-funciona" class="py-20 px-6 bg-navy-800/50">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <span class="text-emerald-accent font-semibold text-sm uppercase tracking-wider">Processo</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-4">Como Funciona</h2>
+                    <p class="text-gray-400 max-w-2xl mx-auto">Simples, rápido e 100% digital. Em apenas 3 passos sua
+                        declaração está pronta.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 relative">
+                    <div
+                        class="hidden md:block absolute top-24 left-1/4 right-1/4 h-0.5 bg-gradient-to-r from-emerald-accent via-emerald-accent to-emerald-accent opacity-30">
+                    </div>
+                    <div class="text-center relative">
+                        <div
+                            class="w-20 h-20 rounded-full bg-emerald-accent/20 border-2 border-emerald-accent flex items-center justify-center mx-auto mb-6 relative z-10">
+                            <span class="text-2xl font-bold text-emerald-accent">1</span>
+                        </div>
+                        <div class="bg-navy-700/50 rounded-2xl p-6">
+                            <div class="w-14 h-14 rounded-xl bg-navy-600 flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-7 h-7 text-emerald-accent" fill="none" stroke="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2">Envie seus Documentos</h3>
+                            <p class="text-gray-400 text-sm">Mande seus informes de rendimento, recibos médicos e outros
+                                documentos pelo WhatsApp.</p>
+                        </div>
+                    </div>
+                    <div class="text-center relative">
+                        <div
+                            class="w-20 h-20 rounded-full bg-emerald-accent/20 border-2 border-emerald-accent flex items-center justify-center mx-auto mb-6 relative z-10">
+                            <span class="text-2xl font-bold text-emerald-accent">2</span>
+                        </div>
+                        <div class="bg-navy-700/50 rounded-2xl p-6">
+                            <div class="w-14 h-14 rounded-xl bg-navy-600 flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-7 h-7 text-emerald-accent" fill="none" stroke="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2">Análise Especializada</h3>
+                            <p class="text-gray-400 text-sm">Será anaisado todos os dados, otimiza deduções e
+                                prepara sua declaração.</p>
+                        </div>
+                    </div>
+                    <div class="text-center relative">
+                        <div
+                            class="w-20 h-20 rounded-full bg-emerald-accent/20 border-2 border-emerald-accent flex items-center justify-center mx-auto mb-6 relative z-10">
+                            <span class="text-2xl font-bold text-emerald-accent">3</span>
+                        </div>
+                        <div class="bg-navy-700/50 rounded-2xl p-6">
+                            <div class="w-14 h-14 rounded-xl bg-navy-600 flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-7 h-7 text-emerald-accent" fill="none" stroke="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2">Receba o Protocolo</h3>
+                            <p class="text-gray-400 text-sm">Aprovamos com você e enviamos para a Receita. Você recebe o
+                                protocolo oficial.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 px-6">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <span class="text-emerald-accent font-semibold text-sm uppercase tracking-wider">Depoimentos</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-4">O que nossos clientes dizem</h2>
+                    <p class="text-gray-400 max-w-2xl mx-auto">Veja a experiência de quem já declarou conosco.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-navy-800 border border-white/10 rounded-2xl p-6">
+                        <div class="flex gap-1 mb-4">
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                        </div>
+                        <p class="text-gray-300 mb-6">"Muito prático! Mandei os documentos pelo WhatsApp e em menos de
+                            24h já tinha minha declaração pronta. Recomendo demais!"</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-blue-500 to-purple-500"></div>
+                            <div>
+                                <p class="text-white font-semibold">Marina Silva</p>
+                                <p class="text-gray-500 text-sm">Advogada</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-navy-800 border border-white/10 rounded-2xl p-6">
+                        <div class="flex gap-1 mb-4">
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                        </div>
+                        <p class="text-gray-300 mb-6">"Tinha medo de errar com meus investimentos em ações e FIIs. Eles
+                            cuidaram de tudo e ainda encontraram prejuízos que eu podia compensar!"</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-green-500 to-teal-500"></div>
+                            <div>
+                                <p class="text-white font-semibold">Ricardo Mendes</p>
+                                <p class="text-gray-500 text-sm">Investidor</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-navy-800 border border-white/10 rounded-2xl p-6">
+                        <div class="flex gap-1 mb-4">
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                        </div>
+                        <p class="text-gray-300 mb-6">"Estava na malha fina há 2 anos. Em uma semana resolveram minha
+                            situação e recebi a restituição. Profissionais de verdade!"</p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-pink-500 to-red-500"></div>
+                            <div>
+                                <p class="text-white font-semibold">Carla Rodrigues</p>
+                                <p class="text-gray-500 text-sm">Médica</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="py-20 px-6 bg-navy-800/50">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-16">
+                    <span class="text-emerald-accent font-semibold text-sm uppercase tracking-wider">Dúvidas</span>
+                    <h2 id="faq-title" class="text-3xl md:text-4xl font-bold mt-4 mb-4">Perguntas Frequentes</h2>
+                    <p class="text-gray-400">Tire suas principais dúvidas sobre a declaração.</p>
+                </div>
+                <div class="space-y-4" id="faq-container">
+                    <div class="faq-item bg-navy-700/50 border border-white/10 rounded-2xl overflow-hidden">
+                        <button class="faq-button w-full px-6 py-5 flex items-center justify-between text-left"
+                            onclick="toggleFaq(this)">
+                            <span class="text-white font-semibold">Qual o prazo para declarar o IR 2025?</span>
+                            <svg class="faq-icon w-5 h-5 text-emerald-accent transition-transform" fill="none"
+                                stroke="currentColor" viewbox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5">
+                            <p class="text-gray-400">O prazo para entrega da declaração do Imposto de Renda 2026
+                                (ano-base 2025) vai de <strong class="text-white">17 de março a 29 de maio de
+                                    2026</strong>. Quem perder o prazo está sujeito a multa mínima de R$ 165,74.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item bg-navy-700/50 border border-white/10 rounded-2xl overflow-hidden">
+                        <button class="faq-button w-full px-6 py-5 flex items-center justify-between text-left"
+                            onclick="toggleFaq(this)">
+                            <span class="text-white font-semibold">Quais documentos preciso enviar?</span>
+                            <svg class="faq-icon w-5 h-5 text-emerald-accent transition-transform" fill="none"
+                                stroke="currentColor" viewbox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5">
+                            <p class="text-gray-400">Os principais documentos são: <strong class="text-white">Informe de
+                                    rendimentos</strong> (empresa, banco, corretora), <strong class="text-white">recibos
+                                    médicos e de educação</strong>, comprovantes de compra/venda de bens, e a declaração
+                                do ano anterior (se houver).</p>
+                        </div>
+                    </div>
+                    <div class="faq-item bg-navy-700/50 border border-white/10 rounded-2xl overflow-hidden">
+                        <button class="faq-button w-full px-6 py-5 flex items-center justify-between text-left"
+                            onclick="toggleFaq(this)">
+                            <span class="text-white font-semibold">Em quanto tempo recebo minha declaração?</span>
+                            <svg class="faq-icon w-5 h-5 text-emerald-accent transition-transform" fill="none"
+                                stroke="currentColor" viewbox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5">
+                            <p class="text-gray-400">Para declarações simplificadas, o prazo é de <strong
+                                    class="text-white">até 24 horas</strong>. Para declarações com investimentos ou mais
+                                complexas, o prazo é de <strong class="text-white">até 48 horas</strong> após o
+                                recebimento de todos os documentos.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item bg-navy-700/50 border border-white/10 rounded-2xl overflow-hidden">
+                        <button class="faq-button w-full px-6 py-5 flex items-center justify-between text-left"
+                            onclick="toggleFaq(this)">
+                            <span class="text-white font-semibold">Como funciona o pagamento?</span>
+                            <svg class="faq-icon w-5 h-5 text-emerald-accent transition-transform" fill="none"
+                                stroke="currentColor" viewbox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5">
+                            <p class="text-gray-400">O pagamento é feito <strong class="text-white">após a conclusão e
+                                    sua aprovação</strong> da declaração. Aceitamos PIX, transferência bancária e cartão
+                                de crédito em até 3x sem juros.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item bg-navy-700/50 border border-white/10 rounded-2xl overflow-hidden">
+                        <button class="faq-button w-full px-6 py-5 flex items-center justify-between text-left"
+                            onclick="toggleFaq(this)">
+                            <span class="text-white font-semibold">E se eu cair na malha fina?</span>
+                            <svg class="faq-icon w-5 h-5 text-emerald-accent transition-transform" fill="none"
+                                stroke="currentColor" viewbox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5">
+                            <p class="text-gray-400">Oferecemos <strong class="text-white">acompanhamento
+                                    completo</strong>. Se sua declaração feita conosco cair na malha fina, fazemos a
+                                retificação sem custo adicional. Para declarações feitas em outros lugares, temos o
+                                serviço de retificação.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 px-6">
+            <div class="max-w-4xl mx-auto">
+                <div
+                    class="relative bg-gradient-to-r from-emerald-accent/20 to-teal-500/20 border border-emerald-accent/30 rounded-3xl p-12 text-center overflow-hidden">
+                    <div
+                        class="absolute top-0 left-0 w-64 h-64 bg-emerald-accent/20 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2">
+                    </div>
+                    <div
+                        class="absolute bottom-0 right-0 w-64 h-64 bg-teal-500/20 rounded-full blur-3xl translate-x-1/2 translate-y-1/2">
+                    </div>
+                    <div class="relative">
+                        <h2 class="text-3xl md:text-4xl font-bold mb-4">Pronto para declarar com tranquilidade?</h2>
+                        <p class="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">Comece agora mesmo. Envie seus
+                            documentos pelo WhatsApp e deixe o resto com a gente.</p>
+                        <a href="https://wa.me/5554997007749?text=Quero%20saber%20mais" target="_blank"
+                            rel="noopener noreferrer"
+                            class="glow-button inline-flex items-center gap-3 bg-emerald-accent text-navy-900 px-10 py-5 rounded-full font-bold text-lg">
+                            <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                            </svg>
+                            Iniciar Conversa no WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="py-12 px-6 border-t border-white/5">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid md:grid-cols-4 gap-8 mb-12">
+                    <div>
+                        <div class="flex items-center gap-2 mb-4">
+                            <div
+                                class="w-10 h-10 rounded-lg bg-gradient-to-br from-emerald-accent to-teal-400 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-navy-900" fill="none" stroke="currentColor"
+                                    viewbox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </div>
+                            <span class="font-bold text-xl">IR<span class="text-emerald-accent">2026</span></span>
+                        </div>
+                        <p class="text-gray-500 text-sm">Sua declaração de imposto de renda com segurança e agilidade.
+                        </p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold mb-4">Serviços</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#servicos" class="text-gray-500 hover:text-white transition text-sm">Declaração
+                                    Simplificada</a></li>
+                            <li><a href="#servicos"
+                                    class="text-gray-500 hover:text-white transition text-sm">Retificação</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold mb-4">Links</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#como-funciona" class="text-gray-500 hover:text-white transition text-sm">Como
+                                    Funciona</a></li>
+                            <li><a href="#faq" class="text-gray-500 hover:text-white transition text-sm">FAQ</a></li>
+                            <li><a href="https://wa.me/5554997007749?text=Quero%20saber%20mais" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="text-gray-500 hover:text-white transition text-sm">Contato</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold mb-4">Contato</h4>
+                        <ul class="space-y-2">
+                            <li class="text-gray-500 text-sm">WhatsApp: (54) 99700-7749</li>
+                            <li class="text-gray-500 text-sm">alinerodriguesgestora@gmail.com</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                    <p class="text-gray-500 text-sm">© 2026 IR2026. Todos os direitos reservados.</p>
+                    <p class="text-gray-600 text-xs">Este serviço não é afiliado à Receita Federal do Brasil.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Função global do FAQ
+        function toggleFaq(button) {
+            const item = button.closest('.faq-item');
+            const content = item.querySelector('.faq-content');
+            const icon = item.querySelector('.faq-icon');
+
+
+            document.querySelectorAll('.faq-item').forEach(otherItem => {
+                if (otherItem !== item) {
+                    otherItem.querySelector('.faq-content').classList.add('hidden');
+                    otherItem.querySelector('.faq-icon').style.transform = 'rotate(0deg)';
+                }
+            });
+
+
+            content.classList.toggle('hidden');
+            icon.style.transform = content.classList.contains('hidden') ? 'rotate(180deg)' : 'rotate(0deg)';
+        }
+
+
+        const defaultConfig = {
+            hero_title: 'Declare seu IR com <span class="gradient-text">segurança</span> sem sair de casa',
+            hero_subtitle: 'Processo 100% digital, rápido e seguro. Deixe sua declaração com especialistas e fique longe da malha fina.',
+            cta_text: 'Falar no WhatsApp',
+            services_title: 'Nossos Serviços',
+            faq_title: 'Perguntas Frequentes',
+            background_color: '#0A0F1E',
+            surface_color: '#101729',
+            text_color: '#FFFFFF',
+            accent_color: '#00E676',
+            secondary_color: '#9CA3AF'
+        };
+
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig,
+                onConfigChange: async (config) => {
+                
+                }
+            });
+        }
+    </script>
+</body>
+
+</html>
+</body>
+
+</html>
